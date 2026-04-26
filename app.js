@@ -1,5 +1,5 @@
-let sana = document.querySelector(".sana");
-let vaqt = document.querySelector(".vaqt");
+let sana = document.getElementById("sana");
+let vaqt = document.getElementById("vaqt");
 
 setInterval(() => {
   let date = new Date();
@@ -21,6 +21,6 @@ setInterval(() => {
   let seconds =
     date.getSeconds() < 10 ? "0" + date.getSeconds() : date.getSeconds();
 
-  sana.textContent = `${day}.${month}.${year}`;
-  vaqt.textContent = `${hours}:${minutes}:${seconds}`;
+  sana.textContent = `${day}.${month}.${year}`
+  vaqt.textContent = `${hours}:${minutes}:${seconds}`
 }, 1000);
